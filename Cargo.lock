@@ -1660,7 +1660,7 @@ dependencies = [
 
 [[package]]
 name = "trainlappcomms"
-version = "0.13.0"
+version = "0.13.1"
 dependencies = [
  "bincode",
  "chrono",
@@ -1675,8 +1675,8 @@ dependencies = [
 
 [[package]]
 name = "truinlag"
-version = "0.13.0"
-source = "git+https://github.com/oocraftrabbitoo/truinlag#b80f8a69ca20243a46a7ddbc5e959b447f71e77f"
+version = "0.13.1"
+source = "git+https://github.com/oocraftrabbitoo/truinlag?branch=release-0.13.0#7a3b1428ed335708dd1549e897ab310ef7f3f5ed"
 dependencies = [
  "async-broadcast",
  "bincode",
